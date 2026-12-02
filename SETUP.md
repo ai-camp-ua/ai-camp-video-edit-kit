@@ -1,4 +1,4 @@
-<!-- setup-version: 2026-11-25.1 -->
+<!-- setup-version: 2026-12-02.1 -->
 # SETUP: local video-editing workspace for Claude Code
 
 You are setting up a workspace for editing videos (Reels, Shorts, TikTok, YouTube) with Claude Code.
@@ -18,7 +18,7 @@ N="$(mktemp -d)/SETUP.md"; curl -fsSL https://raw.githubusercontent.com/ai-camp-
 
 ## Video language
 
-Before installing, settle the language of the user's videos as a two-letter code (`LANG` below: `uk`, `ru`, `en`, `pl`…). Usually it is the language they write to you in; if that is not obvious (for example they write in one language but may record in another), ask one short question. Use `auto` only if they record in several languages. It is saved once in Step 3 and used for transcription and font checks.
+Before installing, settle the language of the user's videos as a two-letter code (`LANG` below: `uk`, `ru`, `en`, `pl`…). Usually it is the language they write to you in; if that is not obvious (for example they write in one language but may record in another), ask one short question. Use `auto` only if they record in several languages. It is saved once in Step 3 and used for transcription.
 
 ## Target
 
